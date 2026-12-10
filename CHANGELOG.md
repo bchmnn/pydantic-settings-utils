@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.3](https://github.com/bchmnn/pydantic-settings-utils/compare/v0.2.2...v0.2.3) (2026-12-10)
+
+
+### Bug Fixes
+
+* set python target-version for ruff ([ecc4213](https://github.com/bchmnn/pydantic-settings-utils/commit/ecc4213ef4f78242e45c7db1bc621b0e85e00c0d))
+
 ## [0.2.2](https://github.com/bchmnn/pydantic-settings-utils/compare/v0.2.1...v0.2.2) (2026-10-28)
 
 
